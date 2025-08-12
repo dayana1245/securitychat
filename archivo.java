@@ -1,7 +1,7 @@
 public void main (){
-    system.out.print("hola mundo" )
+    system.out.print("hello world" )
 }
-//no sirveeee
+//gracias funciona 
 public void saludo ()
 {
     return "hi how are you";
