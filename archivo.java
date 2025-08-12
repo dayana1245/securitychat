@@ -1,8 +1,8 @@
 public void main (){
-    system.out.print("hello world" )
+    system.out.print("hola mundo" )
 }
 //no sirveeee
 public void saludo ()
 {
-    return "hola como estas";
+    return "hi how are you";
 }
